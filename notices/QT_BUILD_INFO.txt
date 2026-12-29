@@ -1,0 +1,24 @@
+QT / PYSIDE6 BUILD INFORMATION
+=============================
+
+Shipped versions (verified from packaged binaries and metadata):
+  Qt                6.12.1  (Qt6Core.dll file version 6.12.1.0)
+  PySide6           6.12.1
+  shiboken6         6.12.1
+
+Origin:
+  Official PySide6 6.12.1 wheels (Qt for Python project, The Qt Company).
+  No SAFF-specific patches to Qt, PySide6 or shiboken6.
+
+Corresponding source:
+  qtbase-everywhere-src-6.12.1.tar.xz
+  pyside-setup-everywhere-src-6.12.1.tar.xz
+
+The upstream source archives include CMake configuration, build scripts and
+installation rules. A compatible rebuild uses the upstream build system; no
+separate SAFF configuration is required for relinking.
+
+If a minimized Qt package is adopted, the shipped module list is recorded in
+../QT_DEPENDENCY_MINIMIZATION.md.
+
+This file does not replace the LGPL-3.0 notice or the source distribution.

@@ -1,0 +1,211 @@
+{
+  "schema": "saff.public-synthetic-fixtures.v1",
+  "provenance": {
+    "body97_translations": "Generalized/m3/pose_data/body97_reference_frame0.json (vanilla Skyrim SE male idle, owner accepted)",
+    "named99_tracks": "Generalized/m3/tools/skyrim_skeleton.xml (XPMSSE-derived, owner accepted)",
+    "annotation_text": "Synthetic authored text; no third-party animation or framework-specific event names",
+    "codec": "pinned hkxc.exe in XML->HKX and HKX->XML verification mode"
+  },
+  "fixtures": [
+    {
+      "name": "le_anon97_rich",
+      "platform": "win32",
+      "profile": "body_only_97",
+      "note": "LE anonymous 97 body-only: duplicates, payloads, same-timestamp, unmapped track",
+      "duration": 0.1,
+      "num_frames": 4,
+      "num_tracks": 97,
+      "path": "fixtures/synthetic/le_anon97_rich.hkx",
+      "sha256": "4fdc602d7fbe041cd2a4036ad9a132babe3a803390789c1dde3d9cb0cd8b8899",
+      "expected_events": [
+        {
+          "source_track_index": 0,
+          "time": 0.0,
+          "text": "Synthetic.Start"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.2,
+          "text": "Synthetic.Event.arg,1,0"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.2,
+          "text": "Synthetic.Event.arg,1,0"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.2,
+          "text": "Synthetic.DupAtTime"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.299999,
+          "text": "Synthetic.End"
+        },
+        {
+          "source_track_index": 2,
+          "time": 0.1,
+          "text": "UnmappedTrack.Synthetic.0x2C90004"
+        }
+      ]
+    },
+    {
+      "name": "se_anon97_rich",
+      "platform": "amd64",
+      "profile": "body_only_97",
+      "note": "SE anonymous 97 body-only: same control set in amd64",
+      "duration": 0.1,
+      "num_frames": 4,
+      "num_tracks": 97,
+      "path": "fixtures/synthetic/se_anon97_rich.hkx",
+      "sha256": "58d72e2db33a8a3de958d4522d99c4634a4b061fb55fbc0cc60e6dd80d6614b4",
+      "expected_events": [
+        {
+          "source_track_index": 0,
+          "time": 0.0,
+          "text": "Synthetic.Start"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.2,
+          "text": "Synthetic.Event.arg,1,0"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.2,
+          "text": "Synthetic.Event.arg,1,0"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.2,
+          "text": "Synthetic.DupAtTime"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.299999,
+          "text": "Synthetic.End"
+        },
+        {
+          "source_track_index": 2,
+          "time": 0.1,
+          "text": "UnmappedTrack.Synthetic.0x2C90004"
+        }
+      ]
+    },
+    {
+      "name": "le_anon97_clean",
+      "platform": "win32",
+      "profile": "body_only_97",
+      "note": "LE anonymous 97 body-only: no timed events (control)",
+      "duration": 0.1,
+      "num_frames": 4,
+      "num_tracks": 97,
+      "path": "fixtures/synthetic/le_anon97_clean.hkx",
+      "sha256": "9e669b108d63213bbf15153efc1129d03110794a6595229d055285f08602354b",
+      "expected_events": []
+    },
+    {
+      "name": "se_anon97_clean",
+      "platform": "amd64",
+      "profile": "body_only_97",
+      "note": "SE anonymous 97 body-only: no timed events (control)",
+      "duration": 0.1,
+      "num_frames": 4,
+      "num_tracks": 97,
+      "path": "fixtures/synthetic/se_anon97_clean.hkx",
+      "sha256": "b2410c6d81611653f6397c8f895fd72f2e4c8fd00c921450cf0e6bb8ebefd322",
+      "expected_events": []
+    },
+    {
+      "name": "le_named99_rich",
+      "platform": "win32",
+      "profile": "named_99",
+      "note": "LE named 99: duplicates, payloads, unmapped track",
+      "duration": 0.1,
+      "num_frames": 4,
+      "num_tracks": 99,
+      "path": "fixtures/synthetic/le_named99_rich.hkx",
+      "sha256": "dcff2e06c1257155f6f0f9bc88be23b9536e96be97f1637cd3e3aab581032ee5",
+      "expected_events": [
+        {
+          "source_track_index": 0,
+          "time": 0.0,
+          "text": "Synthetic.Start"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.1,
+          "text": "Synthetic.Event.arg,1,0"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.1,
+          "text": "Synthetic.Event.arg,1,0"
+        },
+        {
+          "source_track_index": 3,
+          "time": 0.2,
+          "text": "UnmappedTrack.Synthetic.0x8"
+        }
+      ]
+    },
+    {
+      "name": "se_named99_rich",
+      "platform": "amd64",
+      "profile": "named_99",
+      "note": "SE named 99: same control set in amd64",
+      "duration": 0.1,
+      "num_frames": 4,
+      "num_tracks": 99,
+      "path": "fixtures/synthetic/se_named99_rich.hkx",
+      "sha256": "49f611af63b835990908ec3dfa5612353fc7bb28a08caf142fb924902e579ae7",
+      "expected_events": [
+        {
+          "source_track_index": 0,
+          "time": 0.0,
+          "text": "Synthetic.Start"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.1,
+          "text": "Synthetic.Event.arg,1,0"
+        },
+        {
+          "source_track_index": 0,
+          "time": 0.1,
+          "text": "Synthetic.Event.arg,1,0"
+        },
+        {
+          "source_track_index": 3,
+          "time": 0.2,
+          "text": "UnmappedTrack.Synthetic.0x8"
+        }
+      ]
+    },
+    {
+      "name": "le_named99_clean",
+      "platform": "win32",
+      "profile": "named_99",
+      "note": "LE named 99: no timed events (control)",
+      "duration": 0.1,
+      "num_frames": 4,
+      "num_tracks": 99,
+      "path": "fixtures/synthetic/le_named99_clean.hkx",
+      "sha256": "9aec944bf9b29bba824f4d92c2ed2e4446b7efe7f0178d3960efb01e29b6f617",
+      "expected_events": []
+    },
+    {
+      "name": "se_named99_clean",
+      "platform": "amd64",
+      "profile": "named_99",
+      "note": "SE named 99: no timed events (control)",
+      "duration": 0.1,
+      "num_frames": 4,
+      "num_tracks": 99,
+      "path": "fixtures/synthetic/se_named99_clean.hkx",
+      "sha256": "0c77ccce6fd165b2c85496e2f99f236ac24d52cbff24eb4d757e949da436949b",
+      "expected_events": []
+    }
+  ]
+}

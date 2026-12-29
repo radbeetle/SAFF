@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# SAFF build outputs and runtime logs (generated, not committed)
+release_candidate/
+release_final/
+release_publication/
+release_1.0.0/
+Logs/
+.saff_annotation_scan/
+*.log
+*.tmp
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+*.token
+*.secret
+
+# Editor / OS artifacts
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# External / third-party animation corpora (never commit)
+external_fixtures/
+*_work/
+*_pack/

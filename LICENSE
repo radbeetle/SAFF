@@ -1,0 +1,170 @@
+# SAFF Source-Available License
+
+SAFF is **source-available, not OSI-approved open-source software**. GitHub's
+native public forking mechanism cannot be disabled for a public repository,
+and this licence does not override GitHub's applicable platform terms.
+
+Copyright (c) 2026 radbeetle. All rights reserved except as expressly
+granted below.
+
+## 1. Definitions
+
+1. **"Licensor"** means radbeetle, the creator of SAFF.
+2. **"Licensed Work"** means SAFF's project-owned source code, documentation,
+   build scripts, test code authored for SAFF, artwork authored for SAFF, and
+   the SAFF application as distributed by the Licensor, excluding Third-Party
+   Components and Converted Animations.
+3. **"Third-Party Components"** means software, libraries, tools and reference
+   data not authored by the Licensor that are bundled with or required by SAFF,
+   including HKXPack CLI, hkxc, Qt, PySide6, shiboken6, CPython, PyInstaller,
+   Microsoft runtime components, and vanilla- or XPMSSE-derived reference data,
+   as identified in SAFF's third-party notices, corresponding-source
+   documentation and data provenance documentation.
+4. **"Converted Animations"** means animation files produced by processing
+   user-supplied animation inputs with SAFF.
+5. **"Independent Project"** means a genuinely independent software project
+   that is not SAFF and is not a mirror, repackaged distribution, rebranded
+   version, or substantially derived version of the SAFF application.
+6. **"Development Fork"** means a source fork of the official SAFF GitHub
+   repository created through GitHub's ordinary forking mechanism solely for
+   development, experimentation, or preparing improvements to contribute back
+   upstream to the original project, consistent with GitHub's platform terms.
+   A Development Fork is not an independent release of SAFF.
+7. **"Substantially Derived Version"** means a modified or derivative copy of
+   the SAFF application, or of a substantial portion of its project-owned
+   source code presented as an application or tool, including unauthorized
+   independent releases, repackaged builds, rebranded SAFF applications and
+   distributions of unofficial modified builds. Reusing individual functions,
+   classes, modules or other portions of project-owned code in an Independent
+   Project is not, by itself, a Substantially Derived Version.
+
+## 2. Permissions granted
+
+Subject to the restrictions in Section 3, the Licensor grants you a
+non-exclusive, worldwide, royalty-free licence to:
+
+1. **Use SAFF** freely for any lawful purpose of the utility itself, whether
+   commercial or non-commercial, at no cost. This includes personal use,
+   professional or studio use, and use by streamers, creators or other
+   organisations to process animations. This permission covers use of SAFF as
+   a tool; it does not permit selling, licensing for a fee, paywalling or
+   otherwise charging for access to SAFF or any unauthorized derived
+   distribution (see Section 3(4)). No premium versions, paid features, paid
+   early access, exclusive paid builds or mandatory payments exist.
+2. **Access and read the source code** of the Licensed Work.
+3. **Modify SAFF for private use**, including compiling and using private
+   modified builds that are not distributed to others.
+4. **Create a Development Fork** on GitHub for development, experimentation
+   and contributing improvements upstream, consistent with GitHub's applicable
+   platform terms and Section 3.
+5. **Reuse project-owned functions, classes, individual modules and other
+   portions of source code in Independent Projects**, provided you give
+   appropriate attribution identifying "SAFF by radbeetle" and linking to the
+   official repository `https://github.com/radbeetle/SAFF` where reasonably
+   practical, and do not represent the Independent Project as SAFF or as
+   endorsed by the Licensor. No copyleft obligation is imposed on an
+   Independent Project by this section.
+6. **Submit contributions, bug fixes and improvements to the original SAFF
+   project.** By submitting a contribution to the original project, you grant
+   the Licensor permission to incorporate and distribute it under SAFF's
+   then-current licence.
+
+## 3. Restrictions requiring explicit prior written permission
+
+Without the Licensor's explicit prior written permission, you may not:
+
+1. **Reupload, mirror or redistribute SAFF** — in source, binary, archive or
+   package form — on any repository, mod site, file host or other distribution
+   channel, other than a permitted Development Fork under Section 2(4).
+2. **Publish or distribute an unauthorized independent release, repackaged
+   distribution, rebranded SAFF application, or unofficial modified build**,
+   including a Development Fork made available for download as a standalone
+   release, whether or not it is offered for free.
+3. **Redistribute modified versions or Substantially Derived Versions of
+   SAFF**, whether or not they are offered for free.
+4. **Sell, license for a fee, paywall or otherwise charge for access to SAFF
+   or any unauthorized derived distribution**, including paid feature tiers,
+   early-access paywalls or exclusive paid builds.
+
+Private, personal modification and use under Section 2(3), permitted
+Development Forks under Section 2(4), independent code reuse under
+Section 2(5), and lawful commercial or non-commercial use of SAFF as a tool
+under Section 2(1) are not restricted by this section.
+
+GitHub's native public forking feature cannot be disabled for a public
+repository, and this licence does not restrict or override GitHub's applicable
+Terms of Service or platform mechanics. A Development Fork that crosses into
+unauthorized distribution under this Section 3 requires enforcement through
+the owner's direct request, a platform report, or a copyright claim, not a
+technical lock.
+
+## 4. Voluntary financial support
+
+Nothing in this licence prohibits genuinely voluntary financial support to the
+Licensor, including donations, tips, Nexus Mods Donation Points, or genuinely
+optional pay-what-you-want contributions, where permitted by applicable game,
+platform and payment-provider terms, provided that:
+
+1. the complete SAFF application remains freely accessible without payment;
+2. no payment or level of support grants access to files, features, updates,
+   early-access builds or exclusive builds; and
+3. no payment is a condition of using SAFF.
+
+Mandatory payments, paid feature tiers, early-access paywalls, exclusive paid
+builds, and selling or charging for access to SAFF or unauthorized derived
+distributions are not permitted. Any voluntary Donation Points sharing request
+made by the Licensor is kept separate from this licence and is not a mandatory
+payment, royalty, licensing fee or condition of use.
+
+## 5. Third-Party Components
+
+This licence applies only to the Licensed Work. It does **not** grant, modify
+or restrict any rights in Third-Party Components. All rights granted by
+applicable third-party licences are expressly preserved. Each Third-Party
+Component remains governed solely by its own licence and notices as
+distributed with SAFF (for example MIT, Apache-2.0, LGPL-3.0 or GPL-3.0,
+PSF-2.0, and GPL-2.0-or-later with the PyInstaller Bootloader Exception).
+Nothing in this licence limits rights independently granted by those licences,
+including the right to obtain and redistribute an unmodified Third-Party
+Component independently of SAFF under that component's own terms.
+
+In particular, nothing in this licence restricts the modification or
+replacement of LGPL-covered libraries (including Qt, PySide6 and shiboken6),
+or reverse engineering of the combined application as necessary to debug
+modifications to those libraries, as permitted by LGPL-3.0 / GPL-3.0. Bundling
+Third-Party Components with a distribution of SAFF still requires permission
+for the Licensed Work under Section 3. The separate third-party notices and
+corresponding-source obligations documented in SAFF's third-party notices,
+corresponding-source documentation and notices directory remain in force.
+
+## 6. Converted Animations
+
+This licence claims no ownership of Converted Animations and imposes no
+additional royalties, terms, restrictions or conditions on their use or
+distribution. You remain responsible for obtaining permission from the
+original animation creators before redistributing converted third-party
+animations, and for complying with applicable game and distribution-platform
+rules. Any voluntary Donation Points sharing request made by the Licensor is
+separate from this licence and is not a condition of using SAFF.
+
+## 7. No warranty and limitation of liability
+
+THE LICENSED WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF OR INABILITY TO USE THE
+LICENSED WORK.
+
+## 8. Trademarks, termination and severability
+
+No trademark or logo licence is granted. The SAFF name and branding remain
+with the Licensor. This licence terminates automatically if you breach its
+restrictions; upon termination you must stop using and distributing the
+Licensed Work. If any provision is held unenforceable, the remaining
+provisions stay in effect.
+
+---
+
+**Not an OSI-approved open-source licence.** This is a source-available
+licence.

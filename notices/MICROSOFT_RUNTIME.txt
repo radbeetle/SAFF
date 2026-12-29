@@ -1,0 +1,19 @@
+MICROSOFT VISUAL C++ RUNTIME / UNIVERSAL CRT
+============================================
+
+This package includes Microsoft redistributable runtime files, including:
+
+  VCRUNTIME140.dll
+  VCRUNTIME140_1.dll
+  MSVCP140.dll (and related MSVCP140_*.dll files, where present)
+  ucrtbase.dll
+  api-ms-win-*.dll
+
+These files are redistributed under the Microsoft Visual Studio
+redistributable license terms. They are not covered by SAFF's license.
+
+Terms and current guidance:
+  https://visualstudio.microsoft.com/license-terms/
+  https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist
+
+Copyright (C) Microsoft Corporation. All rights reserved.

@@ -1,0 +1,31 @@
+QT / PYSIDE6 NOTICE
+==================
+
+This software includes Qt 6.12.1 and PySide6/shiboken6 6.12.1.
+
+Copyright (C) The Qt Company Ltd. and contributors.
+PySide6 and shiboken6 are developed by the Qt for Python project.
+
+These libraries are licensed under the GNU Lesser General Public License,
+version 3 (LGPL-3.0), and are distributed without warranty. The full license
+text is in LGPL-3.0.txt (with GPL-3.0.txt incorporated by reference).
+
+SAFF is not affiliated with or endorsed by The Qt Company.
+
+Source code for the exact versions:
+  Qt 6.12.1:
+    https://download.qt.io/official_releases/qt/6.12/6.12.1/
+  PySide6 6.12.1:
+    https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.1-src/
+
+Corresponding source: the exact archives qtbase-everywhere-src-6.12.1.tar.xz
+and pyside-setup-everywhere-src-6.12.1.tar.xz are identified with SHA-256
+hashes, no-charge access instructions and intended permanent release locations
+in ../CORRESPONDING_SOURCE.md: official SAFF GitHub Release v1.0.0 assets and a
+clearly labelled optional Nexus companion download (pending final owner
+approval and publication; not yet publicly available).
+
+Replacement: this is a one-folder PyInstaller package. The Qt libraries are
+separate files under _internal/PySide6/ (DLLs, .pyd modules and plugins) and
+_internal/shiboken6/. They can be replaced with compatible modified builds
+without rebuilding the SAFF executable.
